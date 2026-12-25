@@ -11,12 +11,12 @@ def add(a: int, b: int) -> int:
 
 def shipping_cost(country: str) -> str:
     """Return The shipping cost to {country} is 100 USD."""
-    return f"The shipping cost to {country} is 100 USD."
+    return f"The shipping cost to {country} is 100 USD"
 
 
 def favorite_food(country: str) -> str:
     """Return The favorite food of {country} is Pizza."""
-    return f"The favorite food of {country} is Pizza."
+    return f"The favorite food of {country} is Pizza"
 
 
 def refund_policy() -> str:
